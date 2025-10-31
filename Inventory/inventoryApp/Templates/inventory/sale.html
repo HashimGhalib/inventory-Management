@@ -1,0 +1,56 @@
+{% extends 'inventory/base.html' %}
+
+{% block content %}
+
+<div class="row">
+        <div class="col-md-10 col-12 mx-auto mt-5">
+            <div class="d-flex justify-content-end">
+                <a href="#" class="btn btn-primary">+</a>
+            </div>
+
+            <table class="table table-hover table-stripped">
+                <thead>
+                    <tr>
+                        <th scope="col">ID</th>
+                        <th scope="col">Product</th>
+                        <th scope="col">Unit Sold</th>
+                        <th scope="col">Buyer</th>
+                        <th scope="col">Sale Amount</th>
+                        <th scope="col">Sale Date</th>
+                        <th scope="col">Sale Number</th>
+                        <th scope="col"></th>
+                    </tr>
+                </thead>
+                <tbody>
+
+                {%  if sales == null or sales.length == 0 %}
+                    <tr>
+                        <th scope="row">-</th>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td></td>
+                    </tr>
+                {% endif %}
+
+                {% for sale in sales %}
+                    <tr>
+                        <th scope="row">{{ sale.id }}</th>
+                        <td>{{ sale.product.name }}</td>
+                        <td>{{ sale.unit_sold }}</td>
+                        <td>{{ sale.buyer.username }}</td>
+                        <td>{{ sale.sales_amount }}</td>
+                        <td>{{ sale.sales_date }}</td>
+                        <td>{{ sale.sales_number }}</td>
+                        <td></td>
+                    </tr>
+                {% endfor %}
+                </tbody>
+            </table>
+
+        </div>
+
+    </div>
+
+{% endblock content %}

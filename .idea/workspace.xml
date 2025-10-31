@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="bcf884ae-b3a5-450d-a875-40cce9f9aed5" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+        <option value="HTML File" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="2cEQTJWoYIoJ3vOKSqnZbr7aZn7" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;Python.views.executor&quot;: &quot;Debug&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/GHOLIB PC/PycharmProjects/SOCIAL MEDIA&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\GHOLIB PC\PycharmProjects\InventoryManagement\Inventory\inventoryApp\Templates\inventory" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-50da183f06c8-2887949eec09-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-233.13135.95" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="bcf884ae-b3a5-450d-a875-40cce9f9aed5" name="Changes" comment="" />
+      <created>1707674265207</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1707674265207</updated>
+      <workItem from="1707674280668" duration="4166000" />
+      <workItem from="1707746839823" duration="640000" />
+      <workItem from="1708184485493" duration="96000" />
+      <workItem from="1708695065858" duration="911000" />
+      <workItem from="1708696241058" duration="8861000" />
+      <workItem from="1708850504452" duration="172000" />
+      <workItem from="1708875176084" duration="948000" />
+      <workItem from="1708876781261" duration="599000" />
+      <workItem from="1708889745363" duration="13072000" />
+      <workItem from="1709300574473" duration="7043000" />
+      <workItem from="1709401246052" duration="4217000" />
+      <workItem from="1709456293691" duration="10769000" />
+      <workItem from="1709821087184" duration="1839000" />
+      <workItem from="1710160948546" duration="5424000" />
+      <workItem from="1710369700751" duration="7522000" />
+      <workItem from="1710527032864" duration="1443000" />
+      <workItem from="1710580241121" duration="12491000" />
+      <workItem from="1710667991368" duration="3685000" />
+      <workItem from="1710674433051" duration="9755000" />
+      <workItem from="1711480123804" duration="5875000" />
+      <workItem from="1711877901697" duration="5825000" />
+      <workItem from="1713213868727" duration="47000" />
+      <workItem from="1713781983983" duration="3897000" />
+      <workItem from="1714307385939" duration="668000" />
+      <workItem from="1714333779073" duration="176000" />
+      <workItem from="1714334266978" duration="16000" />
+      <workItem from="1714643550148" duration="156000" />
+      <workItem from="1714643753613" duration="19000" />
+      <workItem from="1714644371765" duration="11000" />
+      <workItem from="1714644756275" duration="21000" />
+      <workItem from="1714644848687" duration="29000" />
+      <workItem from="1714645007185" duration="80000" />
+      <workItem from="1714645370943" duration="94000" />
+      <workItem from="1714645645796" duration="28000" />
+      <workItem from="1714646321059" duration="416000" />
+      <workItem from="1714848705960" duration="7430000" />
+      <workItem from="1716664560271" duration="862000" />
+      <workItem from="1716794233682" duration="311000" />
+      <workItem from="1716795712370" duration="53000" />
+      <workItem from="1716796723798" duration="77000" />
+      <workItem from="1716796852815" duration="28000" />
+      <workItem from="1716796913777" duration="61000" />
+      <workItem from="1716797124872" duration="4000" />
+      <workItem from="1716797567756" duration="21000" />
+      <workItem from="1716797669725" duration="91000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/InventoryManagement$views.coverage" NAME="views Coverage Results" MODIFIED="1709460355404" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Inventory/inventoryApp" />
+  </component>
+</project>

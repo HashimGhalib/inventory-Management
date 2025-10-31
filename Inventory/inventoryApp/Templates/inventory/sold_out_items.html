@@ -1,0 +1,51 @@
+{% extends 'inventory/base.html' %}
+
+{% block content %}
+    <div class="row">
+
+        <div class="col-md-10 col-12 mx-auto mt-5">
+            <h1 class="mb-3">Sold Out Items</h1>
+            <div class="d-flex justify-content-end">
+                <a href="{% url 'add-sold-item' %}" class="btn btn-primary">+</a>
+            </div>
+
+        <table class="table table-hover table-stripped">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Item</th>
+                    <th>Quantity Sold</th>
+                    <th>Date Sold</th>
+                </tr>
+            </thead>
+            <tbody>
+                {%  if solds|length == 0 %} <!-- {%  if sold == null or sold.length == 0 %} {%  endif  %}-->
+
+
+                        <tr>
+                            <th scope="row">-</th>
+                            <td>-</td>
+                            <td>-</td>
+                            <td>-</td>
+
+                        </tr>
+                {% endif %}
+
+                {% for sold in solds %}
+                    <tr>
+                        <th scope="row">{{ sold.id }}</th>
+                        <td>{{ sold.name }}</td>
+                        <td>{{ sold.quantity_sold }}</td>
+                        <td>{{ sold.date_sold }}</td>
+                        <td><a href="{% url 'edit-sold-item' sold.id %}"
+                                class="btn btn-outline-secondary">Edit</a></td>
+                        <td><a href="{% url 'delete-sold-item' sold.id %}"
+                                class="btn btn-secondary">Delete</a></td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        </div>
+    </div>
+
+{% endblock content %}
